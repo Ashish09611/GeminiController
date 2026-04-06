@@ -64,8 +64,10 @@ export default class GeminiComponent extends LightningElement {
         this.chatHistory = this.chatHistory.map(chat =>
             chat.id === id ? { ...chat, message } : chat
         );
+
     }
 
+    // handleClear resets the chat history and user input, allowing users to start a new conversation with Gemini without refreshing the page. This method is typically called when a "Clear Chat" button is clicked.
     handleClear() {
         this.chatHistory = [];
         this.userInput = '';

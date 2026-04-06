@@ -1,0 +1,11 @@
+.chat-container {
+    height: 450px;
+}
+
+.chat-history {
+    margin-bottom: 12px;
+}
+
+.input-bar lightning-textarea {
+    min-height: 70px;
+}
